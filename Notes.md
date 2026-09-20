@@ -30,6 +30,7 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 # Items
 
 ## Flint Tools
+All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 
 ### Flint Knife
 - crafted with 1x Flint, 1x Stick
