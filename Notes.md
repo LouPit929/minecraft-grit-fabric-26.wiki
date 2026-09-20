@@ -11,6 +11,7 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - good flint tool textures
 - wooden bucket
 - wooden shield
+- small rocks on the ground
 
 
 ## Blocks
