@@ -21,14 +21,23 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - crafted with 1x log, 4x stick, 4x rock
 - needs to be lit with a fire-starter and fed wood or else it will extinguish
 
-### Charcoal block
-- crafted with 4x charcoal
-- drops 2-4 charcoal on break
+### Charcoal Block
+- Crafted with 4x Charcoal
+- Drops 2-4 Charcoal on break
+- Ignited Logs have a chance to change into Charcoal Block
 
 
 ## Items
+
+### Flint Knife
+- crafted with 1x Flint, 1x Stick
+- required to break Tall Grass into 1x Plant Fiber
+
+- Flint shovel
 - Flint hatchet
 - Flint pickaxe
-- Flint knife
-- Flint shovel
-- Flint spear
+
+
+
+### Flint Spear
+- Basic survival weapon crafted with 1x Flint, 2x Stick
