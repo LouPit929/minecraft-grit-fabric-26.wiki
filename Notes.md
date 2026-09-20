@@ -6,3 +6,8 @@ https://www.curseforge.com/minecraft/mc-mods/no-tree-punching
 
 https://www.curseforge.com/minecraft/mc-mods/earlystage
 - good flint tool textures
+
+
+## Blocks
+### Campfire
+- crafted with 1x log, 4x stick, 4x rock
