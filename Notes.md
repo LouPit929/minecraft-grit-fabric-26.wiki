@@ -6,6 +6,7 @@ https://www.curseforge.com/minecraft/mc-mods/no-tree-punching
 - firestarter
 - plant fiber
 - plant string
+- clay pottery
 
 https://www.curseforge.com/minecraft/mc-mods/earlystage
 - good flint tool textures
