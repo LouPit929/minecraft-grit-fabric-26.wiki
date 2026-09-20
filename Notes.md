@@ -43,3 +43,20 @@ All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 
 ### Flint Spear
 - Basic survival weapon crafted with 1x Flint, 2x Stick
+
+
+---
+# WIP mod sections
+
+# General
+# Client
+# Combat
+# Death
+# Farming
+# Food & Health
+# Items
+# Mining
+# Misc
+# Mobs
+# Sleep
+# World
