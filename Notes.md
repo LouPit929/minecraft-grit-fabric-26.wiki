@@ -9,8 +9,18 @@ https://www.curseforge.com/minecraft/mc-mods/no-tree-punching
 
 https://www.curseforge.com/minecraft/mc-mods/earlystage
 - good flint tool textures
+- wooden bucket
+- wooden shield
 
 
 ## Blocks
 ### Campfire
 - crafted with 1x log, 4x stick, 4x rock
+
+
+## Items
+- Flint hatchet
+- Flint pickaxe
+- Flint knife
+- Flint shovel
+- Flint spear
