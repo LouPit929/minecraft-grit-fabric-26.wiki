@@ -16,8 +16,14 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 
 ## Blocks
+
 ### Campfire
 - crafted with 1x log, 4x stick, 4x rock
+- needs to be lit with a fire-starter and fed wood or else it will extinguish
+
+### Charcoal block
+- crafted with 4x charcoal
+- drops 2-4 charcoal on break
 
 
 ## Items
