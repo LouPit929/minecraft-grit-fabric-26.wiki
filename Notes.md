@@ -1,6 +1,5 @@
-Welcome to the minecraft-grit-fabric-26 wiki!
 
-Inspirations
+# Inspirational Mods
 
 https://www.curseforge.com/minecraft/mc-mods/no-tree-punching
 - firestarter
