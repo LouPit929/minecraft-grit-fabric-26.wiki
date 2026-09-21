@@ -16,8 +16,18 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 # Blocks
 
+### Rock
+- Spawn naturally around on the ground
+- Craft Cobblestone with 4x Rock
+
+### Fire Pit
+- Crafted with 1x Log, 2x Stick, 1x Plant Fiber
+- Does not need to be lit with a Fire Starter
+- Can be refueled with wood until extinguished
+- Changes into a Charcoal Block when extinguished
+
 ### Campfire
-- crafted with 1x log, 4x stick, 4x rock
+- Crafted with 1x Log, 4x Stick, 4x Cobblestone
 - needs to be lit with a fire-starter and fed wood or else it will extinguish
 
 ### Charcoal Block
