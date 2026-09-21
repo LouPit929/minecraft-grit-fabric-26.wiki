@@ -38,6 +38,15 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 # Items
 
+## Materials
+
+### Plant Fiber
+- Dropped by Tall Grass when broken with Flint Knife
+
+### Plant String
+- Crafted with Plant Fiber
+
+
 ## Flint Tools
 All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 
