@@ -75,7 +75,7 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 #### Flint Knife
 - crafted with 1x Flint, 1x Stick
-- required to break Tall Grass into 1x Plant Fiber
+- required to acquire Feathers from Chickens, Leather from Cows, Plan Fiber from Tall Grass
 
 #### Flint Spear
 - Basic survival weapon crafted with 1x Flint, 2x Stick
