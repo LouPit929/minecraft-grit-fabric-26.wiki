@@ -35,6 +35,10 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - Drops 2-4 Charcoal on break
 - Ignited Logs have a chance to change into Charcoal Block
 
+### Flint Block
+- Crafted with 4x Flint
+- Drops 2-4 Flint on break
+
 
 # Items
 
