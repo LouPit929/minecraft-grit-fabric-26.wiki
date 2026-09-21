@@ -129,11 +129,6 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 ## Mining
 - Ores are no longer discarded when exposed to air.
 
----
-
-# WIP mod sections
-
-
 
 ## Misc
 
@@ -147,7 +142,12 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 #### Gatherer - use a flint knife to get straw from grass
 #### Hunter - kill a mob with a weapon
 
+
 ## Mobs
 
-## World
 
+## World
+- Dead Bushes -> Sticks
+- Berry Bushes -> Berries
+- Tall Grass -> Plant Fiber
+- Flint, Rocks
