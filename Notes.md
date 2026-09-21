@@ -115,7 +115,7 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 #### Crockpot
 - Place over a Campfire to craft Food Recipes
-- Meals ([Farmer's Delight](https://farmersdelight.fandom.com/wiki/Meals))
+- Meals (Farmer's Delight [Meals](https://farmersdelight.fandom.com/wiki/Meals), [Finger Foods](https://farmersdelight.fandom.com/wiki/Finger_Foods), [Feasts](https://farmersdelight.fandom.com/wiki/Feasts))
 
 
 ## Death
