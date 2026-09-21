@@ -54,6 +54,14 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - Crafted with 4x Flint
 - Drops 2-4 Flint on break
 
+#### Clay shovel
+- Dig clay with Clay Shovel
+- Right-click clay to mold it, then cook the product
+    - Worked clay -> large vessel -> small vessel -> clay bucket -> clay pot
+- Large vessel - transportable storage block with 15 slots
+- Small vessel - storage accessible by right-clicking in inventory, 9 slots
+- Craft clay bricks to smelt
+
 
 ## Items
 
