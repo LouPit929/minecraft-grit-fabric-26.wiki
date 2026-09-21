@@ -67,8 +67,20 @@ All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 ### Flint Spear
 - Basic survival weapon crafted with 1x Flint, 2x Stick
 
+# Sleep
+
+### Straw Bed
+- Sleep through the night without resetting your spawn
+
+
+# Food & Health
+
+### Crockpot
+- Place over a Campfire to craft Food Recipes
+
 
 ---
+
 # WIP mod sections
 
 # General
@@ -76,10 +88,10 @@ All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 # Combat
 # Death
 # Farming
-# Food & Health
+
 # Items
 # Mining
 # Misc
 # Mobs
-# Sleep
+
 # World
