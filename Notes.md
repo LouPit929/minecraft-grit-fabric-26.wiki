@@ -14,84 +14,99 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - small rocks on the ground
 
 
-# Blocks
+## Blocks
 
-### Rock
+#### Rock
 - Spawn naturally around on the ground
 - Craft Cobblestone with 4x Rock
 
-### Fire Pit
+#### Fire Pit
 - Crafted with 1x Log, 2x Stick, 1x Plant Fiber
 - Does not need to be lit with a Fire Starter
 - Can be refueled with wood until extinguished
 - Changes into a Charcoal Block when extinguished
 
-### Campfire
+#### Campfire
 - Crafted with 1x Log, 4x Stick, 4x Cobblestone
 - needs to be lit with a fire-starter and fed wood or else it will extinguish
 
-### Charcoal Block
+#### Charcoal Block
 - Crafted with 4x Charcoal
 - Drops 2-4 Charcoal on break
 - Ignited Logs have a chance to change into Charcoal Block
 
-### Flint Block
+#### Flint Block
 - Crafted with 4x Flint
 - Drops 2-4 Flint on break
 
 
-# Items
+## Items
 
-## Materials
+- Removed wooden tools
+- Wooden sword replaced with Wooden Bat, which has infinite durability, dealing knockback I instead of damage. 
 
-### Plant Fiber
+### Materials
+
+#### Plant Fiber
 - Dropped by Tall Grass when broken with Flint Knife
 
-### Plant String
+#### Plant String
 - Crafted with Plant Fiber
 
 
-## Flint Tools
+### Flint Tools
 All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 
-### Flint Knife
+#### Flint Knife
 - crafted with 1x Flint, 1x Stick
 - required to break Tall Grass into 1x Plant Fiber
 
-### Flint Shovel
+#### Flint Shovel
 
-### Flint Hatchet
+#### Flint Hatchet
 
-### Flint Pickaxe
+#### Flint Pickaxe
 
-### Flint Spear
+#### Flint Spear
 - Basic survival weapon crafted with 1x Flint, 2x Stick
 
-# Sleep
+## Sleep
 
-### Straw Bed
+#### Straw Bed
 - Sleep through the night without resetting your spawn
 
 
-# Food & Health
+## Food & Health
 
-### Crockpot
+- Health does not regenerate naturally. Food now also generates health alongside hunger; the amount of health each foodstuff regenerates is configurable per-item (not a single vanilla-wide value)
+- Hunger depletes at a flat rate from 20 to 0 over 2 in-game days (40 minutes), 1 point/2 minutes (base decay rate)
+- Vanilla exhaustion values (hunger drain from sprinting, jumping, attacking, etc.) are configurable, and should be tuned relative to the base decay rate above rather than left at vanilla defaults
+- Players can sprint even at 1 hunger, but will sprint slower below 6 hunger
+- Raw foods have 70% chance to apply poison
+
+#### Crockpot
 - Place over a Campfire to craft Food Recipes
 
+
+## Death
+
+- Upon death, Player's maximum health decreases by 4 health to a minimum of 4/20 max health
+- After death, respawn within a radius of bed rather than at bed
+- Upon respawn, Player spawns with 12/20 hunger, and at min(10, max health) health
+- Max health can only be restored in-game with a Booster Shot, crafted with 1 bonemeal, 1 fermented spider eye, and 1 rotten flesh, which restores 4 max health
+
+
+## Mining
+- Ores are no longer discarded when exposed to air.
 
 ---
 
 # WIP mod sections
 
-# General
-# Client
-# Combat
-# Death
-# Farming
-
-# Items
-# Mining
-# Misc
-# Mobs
-
-# World
+## General
+## Client
+## Combat
+## Farming
+## Misc
+## Mobs
+## World
