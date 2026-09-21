@@ -14,6 +14,10 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - small rocks on the ground
 
 ---
+# (Planned) Features
+
+## General
+
 
 ## Client
 - Brightness locked at lowest setting
@@ -63,6 +67,12 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - Craft clay bricks to smelt
 
 
+## Combat
+
+
+## Farming
+
+
 ## Items
 
 - Removed wooden tools
@@ -105,6 +115,7 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 #### Crockpot
 - Place over a Campfire to craft Food Recipes
+- Meals ([Farmer's Delight](https://farmersdelight.fandom.com/wiki/Meals))
 
 
 ## Death
@@ -122,9 +133,6 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 # WIP mod sections
 
-## General
-## Combat
-## Farming
 
 
 ## Misc
