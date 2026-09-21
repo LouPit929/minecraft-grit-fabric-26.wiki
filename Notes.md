@@ -13,6 +13,21 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 - wooden shield
 - small rocks on the ground
 
+---
+
+## Client
+- Brightness locked at lowest setting
+
+#### Compass 
+- Displays coordinates in HUD
+
+#### Clock 
+- Indicates the Day Count and the time of day and displays in HUD
+
+#### Rotary Calendar ([BTA](https://bta.miraheze.org/wiki/Rotary_Calendar))
+- Crafted with 4x Wooden Planks, 1x Redstone Dust
+- Indicates the current season, current biome, and current weather, and displays in HUD
+
 
 ## Blocks
 
@@ -55,20 +70,16 @@ https://www.curseforge.com/minecraft/mc-mods/earlystage
 
 
 ### Flint Tools
-All craftable in the 2x2 grid using Flint, Sticks, and Plant String
+- Flint Shovel, Flint Hatchet, Flint Pickaxe, of similar durability to Wood tools
+- All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 
 #### Flint Knife
 - crafted with 1x Flint, 1x Stick
 - required to break Tall Grass into 1x Plant Fiber
 
-#### Flint Shovel
-
-#### Flint Hatchet
-
-#### Flint Pickaxe
-
 #### Flint Spear
 - Basic survival weapon crafted with 1x Flint, 2x Stick
+
 
 ## Sleep
 
@@ -104,9 +115,23 @@ All craftable in the 2x2 grid using Flint, Sticks, and Plant String
 # WIP mod sections
 
 ## General
-## Client
 ## Combat
 ## Farming
+
+
 ## Misc
+
+### Achievements
+
+#### Words will never hurt me! - collect Sticks & Stones
+#### Craft a handheld torch
+#### Immunity Challenge - Craft a Fire Pit
+#### Advanced Pyrotechnics - Craft a Campfire
+#### Craft Flint Tools
+#### Gatherer - use a flint knife to get straw from grass
+#### Hunter - kill a mob with a weapon
+
 ## Mobs
+
 ## World
+
